@@ -6,11 +6,11 @@
     <description>每日 GitHub Trending 幽默点评——AI 写段子，程序员图一乐</description>
     <language>zh-CN</language>
     <item>
-      <title>🔥 今天 GitHub 被 Agent Skills 占领了，连 NGINX 都显得格格不入</title>
-      <link>https://trending.dev/posts/2026-11-30.html</link>
-      <description>朋友们，今天打开 Trending 我以为走错了片场——满屏都是 "Skill"、"Agent"、"Claude Code"，感觉再不给自己装几个 skill，明天就要被优化掉了。唯一格格不入的是 NGINX，像个穿着西装去蹦迪的中年人，安静地站在那里，日增 94 星，稳定得像它的 worker_processes。</description>
-      <pubDate>2026-11-30T00:00:00Z</pubDate>
-      <guid>https://trending.dev/posts/2026-11-30.html</guid>
+      <title>🔥 GitHub Trending 今日体检报告：全民造 Agent 技能包，NGINX 混在里面显得特别无辜</title>
+      <link>https://trending.dev/posts/2026-12-01.html</link>
+      <description>各位老铁，今天的热榜我一看就笑了——15 个项目里起码有 8 个在卖“技能包”，感觉整个 GitHub 就像是双十一的军火展销会，人人都在给 AI 装弹夹。写代码的尽头不是架构师，是给 Claude 塞小抄。</description>
+      <pubDate>2026-12-01T00:00:00Z</pubDate>
+      <guid>https://trending.dev/posts/2026-12-01.html</guid>
     </item>
   </channel>
 </rss>
