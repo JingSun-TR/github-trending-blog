@@ -6,11 +6,11 @@
     <description>每日 GitHub Trending 幽默点评——AI 写段子，程序员图一乐</description>
     <language>zh-CN</language>
     <item>
-      <title>🔥 GitHub Trending 今日体检报告：全民造 Agent 技能包，NGINX 混在里面显得特别无辜</title>
-      <link>https://trending.dev/posts/2026-12-01.html</link>
-      <description>各位老铁，今天的热榜我一看就笑了——15 个项目里起码有 8 个在卖“技能包”，感觉整个 GitHub 就像是双十一的军火展销会，人人都在给 AI 装弹夹。写代码的尽头不是架构师，是给 Claude 塞小抄。</description>
-      <pubDate>2026-12-01T00:00:00Z</pubDate>
-      <guid>https://trending.dev/posts/2026-12-01.html</guid>
+      <title>🔥 GitHub Trending 今日大赏：当 33 万星的项目和"两小时训模型"同框</title>
+      <link>https://trending.dev/posts/2026-12-02.html</link>
+      <description>今天的 Trending 榜有个魔幻现实：一边是 33 万星的"技能框架"，一边是告诉你两小时就能训出大模型的教程。我寻思着，人类花了两小时训出 64M 模型，然后花两年学怎么把它部署上线——这就是 AI 时代的能量守恒。</description>
+      <pubDate>2026-12-02T00:00:00Z</pubDate>
+      <guid>https://trending.dev/posts/2026-12-02.html</guid>
     </item>
   </channel>
 </rss>
