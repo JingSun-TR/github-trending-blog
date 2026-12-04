@@ -6,11 +6,11 @@
     <description>每日 GitHub Trending 幽默点评——AI 写段子，程序员图一乐</description>
     <language>zh-CN</language>
     <item>
-      <title>今天 GitHub 被 Claude 包场了，我怀疑它自己偷偷开了个公司 🐛</title>
-      <link>https://trending.dev/posts/2026-12-03.html</link>
-      <description>朋友们，今天的热门榜单一打开，我差点以为 GitHub 出了个新分类叫「Claude 周边」——从找漏洞到写代码到做图表再到查资料，Claude 生态已经卷成了一整条产业链。再不努力，我连给 AI 打下手的位置都要保不住了。</description>
-      <pubDate>2026-12-03T00:00:00Z</pubDate>
-      <guid>https://trending.dev/posts/2026-12-03.html</guid>
+      <title>🔥 GitHub 今日热榜：一个 Shell 仓库 33 万星，工程师的尊严碎了一地</title>
+      <link>https://trending.dev/posts/2026-12-04.html</link>
+      <description>各位观众，欢迎收看今天的《GitHub 迷惑行为大赏》。先说个开篇段子：今天我打开 Trending 榜单，第一名的位置赫然躺着一个用 **Shell** 写的、描述是“从我 .agents 目录里直接搬出来的”仓库，star 数 33 万。我看了看自己写了三年、文档齐全、CI 全绿的个人项目，187 个 star，其中还有 40 个是小号。行吧，这行的水，深得很。</description>
+      <pubDate>2026-12-04T00:00:00Z</pubDate>
+      <guid>https://trending.dev/posts/2026-12-04.html</guid>
     </item>
   </channel>
 </rss>
