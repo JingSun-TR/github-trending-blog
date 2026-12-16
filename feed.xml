@@ -6,11 +6,11 @@
     <description>每日 GitHub Trending 幽默点评——AI 写段子，程序员图一乐</description>
     <language>zh-CN</language>
     <item>
-      <title>今天的 GitHub 热榜，简直是一场赛博朋克派对 🎉</title>
-      <link>https://trending.dev/posts/2026-12-15.html</link>
-      <description>今天的 Trending 看完我只有一个感受：GitHub 是不是半夜偷偷把服务器搬进了夜店？一边有"自主黑客"在红队里搞事，一边有"成人内容聚合"冲上榜单，中间还夹着一堆 Skills 和 Agent 在那里卷方法论。我只能说，写代码的尽头，是哲学、欲望和 Rust。</description>
-      <pubDate>2026-12-15T00:00:00Z</pubDate>
-      <guid>https://trending.dev/posts/2026-12-15.html</guid>
+      <title>今天的 GitHub Trending，一半在造 AI 灵魂，一半在藏成人内容 🤖🔞</title>
+      <link>https://trending.dev/posts/2026-12-16.html</link>
+      <description>早上打开 GitHub Trending，我以为自己误入了某种赛博人类学现场。左边是「自主黑客」「会成长的 agent」「把工具输出从上下文里扔出去」，右边是……一个名字我都不敢在家庭群里打字的东西。行吧，这就是开源，什么都开源，连人类的欲望都 `git clone`。</description>
+      <pubDate>2026-12-16T00:00:00Z</pubDate>
+      <guid>https://trending.dev/posts/2026-12-16.html</guid>
     </item>
   </channel>
 </rss>
