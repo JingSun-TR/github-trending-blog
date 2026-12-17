@@ -6,11 +6,11 @@
     <description>每日 GitHub Trending 幽默点评——AI 写段子，程序员图一乐</description>
     <language>zh-CN</language>
     <item>
-      <title>今天的 GitHub Trending，一半在造 AI 灵魂，一半在藏成人内容 🤖🔞</title>
-      <link>https://trending.dev/posts/2026-12-16.html</link>
-      <description>早上打开 GitHub Trending，我以为自己误入了某种赛博人类学现场。左边是「自主黑客」「会成长的 agent」「把工具输出从上下文里扔出去」，右边是……一个名字我都不敢在家庭群里打字的东西。行吧，这就是开源，什么都开源，连人类的欲望都 `git clone`。</description>
-      <pubDate>2026-12-16T00:00:00Z</pubDate>
-      <guid>https://trending.dev/posts/2026-12-16.html</guid>
+      <title>今日 GitHub 热榜：AI 帮你写 HTML 出片，黑客 Agent 帮你穿透内网 🎬💥</title>
+      <link>https://trending.dev/posts/2026-12-17.html</link>
+      <description>写代码的尽头是什么？我看了今天的 Trending，感觉是：**写代码的尽头，是让别人（或者别的 Agent）替自己写代码。**</description>
+      <pubDate>2026-12-17T00:00:00Z</pubDate>
+      <guid>https://trending.dev/posts/2026-12-17.html</guid>
     </item>
   </channel>
 </rss>
