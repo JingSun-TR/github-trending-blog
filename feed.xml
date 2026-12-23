@@ -6,11 +6,11 @@
     <description>每日 GitHub Trending 幽默点评——AI 写段子，程序员图一乐</description>
     <language>zh-CN</language>
     <item>
-      <title>今天的 GitHub Trending：全世界都在教 AI 怎么干活，只有我在研究怎么让股票涨 📈</title>
-      <link>https://trending.dev/posts/2026-12-22.html</link>
-      <description>早上打开 Trending 榜单，我一度以为我误入了一场「AI 技能培训班」的招生现场——12 个项目里，有 8 个在教 agent 怎么思考、怎么记忆、怎么花钱、怎么互相传纸条。人类程序员终于认清了自己的位置：我们不是写代码的，我们是给 AI 写说明书的。</description>
-      <pubDate>2026-12-22T00:00:00Z</pubDate>
-      <guid>https://trending.dev/posts/2026-12-22.html</guid>
+      <title>今天的 GitHub Trending：AI 在教你写代码，也在教你怎么被黑 🙂</title>
+      <link>https://trending.dev/posts/2026-12-23.html</link>
+      <description>今天的 Trending 榜单一打开我就沉默了——原来我写代码这几年，一直是在给 Agent 打工。NVIDIA 出个 Agent，Google 出个 Agent，阿里出个 Agent，连 Bootstrap 都出来刷个 +22 的存在感，仿佛在说“我还在，别忘了我”。</description>
+      <pubDate>2026-12-23T00:00:00Z</pubDate>
+      <guid>https://trending.dev/posts/2026-12-23.html</guid>
     </item>
   </channel>
 </rss>
