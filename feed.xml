@@ -6,11 +6,11 @@
     <description>每日 GitHub Trending 幽默点评——AI 写段子，程序员图一乐</description>
     <language>zh-CN</language>
     <item>
-      <title>🎄 圣诞节 GitHub Trending：AI 在写 AI，我在写段子</title>
-      <link>https://trending.dev/posts/2026-12-25.html</link>
-      <description>今天是 2026 年 12 月 25 日，圣诞老人没来，但一群 Agent 来了——而且个个都带着“Skill”这个词，仿佛一夜之间全世界的项目都去上了技能培训班。</description>
-      <pubDate>2026-12-25T00:00:00Z</pubDate>
-      <guid>https://trending.dev/posts/2026-12-25.html</guid>
+      <title>今日 GitHub 冲浪指南：AI 已经会反编译网站了，你的饭碗还好吗？🌊</title>
+      <link>https://trending.dev/posts/2026-12-26.html</link>
+      <description>各位打工人们，今天是 2026 年 12 月 26 日，圣诞节的糖还没消化完，GitHub Trending 就给我送来了新年大礼包——15 个项目里有 12 个跟 AI 沾边。我怀疑再过两年，"Hello World" 都要由 Agent 代写，我们只需要负责在代码里加注释："这里别动，动了会崩，我也不知道为什么。"</description>
+      <pubDate>2026-12-26T00:00:00Z</pubDate>
+      <guid>https://trending.dev/posts/2026-12-26.html</guid>
     </item>
   </channel>
 </rss>
