@@ -6,11 +6,11 @@
     <description>每日 GitHub Trending 幽默点评——AI 写段子，程序员图一乐</description>
     <language>zh-CN</language>
     <item>
-      <title>📡 今日 GitHub 热榜：AI 帮你写新闻、画游戏、写 LinkedIn，人类还剩什么？🤔</title>
-      <link>https://trending.dev/posts/2026-12-27.html</link>
-      <description>今天打开 Trending，我一度以为自己误入了某个 AI 展销会。15 个项目里 11 个带 "agent"、"skill"、"LLM"——这届开源社区不行了，全在给 AI 打零工。只有第 13 名看起来还像人类在搞事。</description>
-      <pubDate>2026-12-27T00:00:00Z</pubDate>
-      <guid>https://trending.dev/posts/2026-12-27.html</guid>
+      <title>📡 今日 GitHub 冲浪简报：AI 给自己配了眼睛、嘴和手机，程序员只管点外卖</title>
+      <link>https://trending.dev/posts/2026-12-28.html</link>
+      <description>今天的 Trending 让我产生了一种微妙的错觉：我好像不是在刷代码仓库，而是在刷一份"AI 员工入职体检报告"。有给 AI 配眼睛的，有给 AI 配嘴的，有给 AI 配手机的，还有给 AI 配"防指纹马甲"的。唯有最硬核的那个——Google 的运筹优化工具——还在安安静静地解线性规划，像个在派对上认真算 AA 制的人。</description>
+      <pubDate>2026-12-28T00:00:00Z</pubDate>
+      <guid>https://trending.dev/posts/2026-12-28.html</guid>
     </item>
   </channel>
 </rss>
