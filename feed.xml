@@ -6,11 +6,11 @@
     <description>每日 GitHub Trending 幽默点评——AI 写段子，程序员图一乐</description>
     <language>zh-CN</language>
     <item>
-      <title>🤖 今日 GitHub 热榜：AI 卷疯了，人类只能靠藏显卡过日子</title>
-      <link>https://trending.dev/posts/2026-12-31.html</link>
-      <description>今天打开 Trending，我一度以为自己误入了某家 AI 公司的内部 wiki。满屏的 `skills`、`agent`、`agentic`，看得我头皮发麻——现在连写个 Hello World 都要先给 agent 配九套技能树？</description>
-      <pubDate>2026-12-31T00:00:00Z</pubDate>
-      <guid>https://trending.dev/posts/2026-12-31.html</guid>
+      <title>🔥 GitHub Trending 日报：当「技能」比人还多，显卡开始自己解锁自己</title>
+      <link>https://trending.dev/posts/2027-01-01.html</link>
+      <description>新年第一天，我打开 GitHub Trending，本来只想摸鱼五分钟，结果发现整个榜单都在卷 AI Agent——有的教 AI 画画，有的教 AI 挖洞，还有的直接把英伟达显卡的「封印」给掀了。2027 年的第一天，程序员们的愿望大概是：别让 Agent 取代我，至少等我先摸完这条鱼。</description>
+      <pubDate>2027-01-01T00:00:00Z</pubDate>
+      <guid>https://trending.dev/posts/2027-01-01.html</guid>
     </item>
   </channel>
 </rss>
