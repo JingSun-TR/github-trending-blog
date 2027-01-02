@@ -6,11 +6,11 @@
     <description>每日 GitHub Trending 幽默点评——AI 写段子，程序员图一乐</description>
     <language>zh-CN</language>
     <item>
-      <title>🔥 GitHub Trending 日报：当「技能」比人还多，显卡开始自己解锁自己</title>
-      <link>https://trending.dev/posts/2027-01-01.html</link>
-      <description>新年第一天，我打开 GitHub Trending，本来只想摸鱼五分钟，结果发现整个榜单都在卷 AI Agent——有的教 AI 画画，有的教 AI 挖洞，还有的直接把英伟达显卡的「封印」给掀了。2027 年的第一天，程序员们的愿望大概是：别让 Agent 取代我，至少等我先摸完这条鱼。</description>
-      <pubDate>2027-01-01T00:00:00Z</pubDate>
-      <guid>https://trending.dev/posts/2027-01-01.html</guid>
+      <title>🔧 今日 GitHub 热榜：有人给显卡"松绑"，有人囤积技能，有人把 3 万个网站当人肉搜索引擎</title>
+      <link>https://trending.dev/posts/2027-01-02.html</link>
+      <description>早上刷 Trending 的时候，我一度怀疑自己点进了什么赛博武侠小说——一个 Rust 项目在给显卡"松绑"，一个 Shell 项目在卖"真·工程师技能"，还有个 Python 项目能从 3 万个网站扒你底裤。写代码的快乐，大概就是这么朴实无华且危险吧。</description>
+      <pubDate>2027-01-02T00:00:00Z</pubDate>
+      <guid>https://trending.dev/posts/2027-01-02.html</guid>
     </item>
   </channel>
 </rss>
